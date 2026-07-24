@@ -24,4 +24,4 @@ AI 앱을 직접 기획·개발·배포하고, *"소속 업체 자료를 근거�
 
 ### 🔗 Links
 
-AI 콘텐츠 채널 — [@AITrend09](https://www.youtube.com/@AITrend09) · pdshk08@gmail.com
+공식 홈페이지 — [seohuikyung.com](https://seohuikyung.com/) · AI 콘텐츠 채널 — [@AITrend09](https://www.youtube.com/@AITrend09) · pdshk08@gmail.com
